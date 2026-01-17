@@ -1,0 +1,5 @@
+{
+  "name": "Information Extractor",
+  "description": "Local PDF text parser that extracts 16-digit FCN codes and applies character-level transformations.",
+  "requestFramePermissions": []
+}
